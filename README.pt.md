@@ -2,8 +2,7 @@
 
 # 💨 Portal do Thanos
 
-Um efeito de portal inspirado no Thanos, construído com **Three.js** e **WebGL**.  
-Apresenta animação de partículas em tempo real, efeitos de energia brilhante e visuais 3D imersivos.
+Um efeito de portal inspirado no Thanos, construído com **Three.js** e **WebGL**. Apresenta animação de partículas em tempo real, efeitos de energia brilhante e visuais 3D imersivos.
 
 ![Demonstração do Portal Thanos](https://github.com/KrishBharadwaj5678/Thanos-Portal/raw/main/ThanosPortalDemo.png)
 
