@@ -1,7 +1,10 @@
+[English](README.md) | [Português](README.pt.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+
 # 💨 Thanos Portal
 
 A Thanos-inspired portal effect built with Three.js and WebGL, featuring real-time particle animation, glowing energy effects, and immersive 3D visuals. 
 
+![ThanosPortalDemo](https://github.com/KrishBharadwaj5678/Thanos-Portal/raw/main/ThanosPortalDemo.png)
 
 ## ✨ Features
 
