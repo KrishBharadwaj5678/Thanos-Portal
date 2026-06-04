@@ -34,7 +34,7 @@ A Thanos-inspired portal effect built with Three.js and WebGL, featuring real-ti
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/thanos-portal.git
+git clone https://github.com/KrishBharadwaj5678/Thanos-Portal.git
 ````
 
 ### 2️⃣ Navigate to project directory
