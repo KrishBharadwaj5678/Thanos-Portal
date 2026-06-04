@@ -34,7 +34,7 @@ Um efeito de portal inspirado no Thanos, construído com **Three.js** e **WebGL*
 ### 1️⃣ Clonar o repositório
 
 ```bash
-git clone https://github.com/your-username/thanos-portal.git
+git clone https://github.com/KrishBharadwaj5678/Thanos-Portal.git
 ````
 
 ### 2️⃣ Navegar até o diretório do projeto
