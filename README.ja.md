@@ -35,7 +35,7 @@ Three.js と WebGL を使用して作成された、サノスにインスパイ�
 ### 1️⃣ リポジトリをクローン
 
 ```bash
-git clone https://github.com/your-username/thanos-portal.git
+git clone https://github.com/KrishBharadwaj5678/Thanos-Portal.git
 ````
 
 ### 2️⃣ プロジェクトディレクトリに移動
